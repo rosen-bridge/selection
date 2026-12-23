@@ -28,11 +28,11 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@rosen-bridge/abstract-logger": "^4.0.0",
+    "@rosen-bridge/abstract-logger": "^4.1.0",
     "@rosen-bridge/selection-types": "^1.0.1"
   },
   "engines": {
-    "node": ">=22.18.0",
-    "npm": "11.6.2"
+    "node": "^24.24.0",
+    "npm": "^11.21.3"
   }
 }
